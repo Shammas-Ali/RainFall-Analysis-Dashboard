@@ -5,7 +5,7 @@ live API, cleans it, analyses rainfall patterns and extreme events, and presents
 results as charts and a dashboard. It supports drainage and flood-risk understanding,
 which links data analysis with civil engineering work.
 
-Developed during Supervised Industrial Training at NESPAK, Lahore.
+Developed during Supervised Industrial Training at Virtual Dive Studio, Lahore.
 
 ## Objectives
 - Collect real weather data using an API (requests)
