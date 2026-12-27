@@ -77,4 +77,4 @@ Run `pytest` to run the tests.
 - Results are for learning and should not replace formal hydrological design.
 
 ## Author
-Muhammad Anas, Roll No 22CT019, BSc Civil Engineering Technology
+Muhammad Shammas Naveed
